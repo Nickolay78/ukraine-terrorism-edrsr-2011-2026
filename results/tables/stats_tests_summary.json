@@ -1,0 +1,156 @@
+{
+  "n_raw_extracted": 610,
+  "n_excluded_total": 48,
+  "n_clean_verdicts": 562,
+  "n_unique_cases": 546,
+  "n_wave_2014_2021": 473,
+  "n_wave_2022_2026": 70,
+  "n_continuing_2014_2026": 13,
+  "tail_effect_by_adj_date_2022_2026": {
+    "total_verdicts_2022_2026": 355,
+    "wave_2014_2021_n": 273,
+    "wave_2014_2021_pct": 76.9,
+    "wave_2022_2026_n": 70,
+    "wave_2022_2026_pct": 19.7,
+    "continuing_n": 12,
+    "continuing_pct": 3.4
+  },
+  "telegram_known_vs_all": {
+    "w1": {
+      "total": 473,
+      "known": 145,
+      "unknown": 328,
+      "unknown_pct": 69.3,
+      "hit": 2,
+      "pct_of_all": 0.4,
+      "pct_of_known": 1.4
+    },
+    "w2": {
+      "total": 70,
+      "known": 58,
+      "unknown": 12,
+      "unknown_pct": 17.1,
+      "hit": 51,
+      "pct_of_all": 72.9,
+      "pct_of_known": 87.9
+    }
+  },
+  "mercenary_known_vs_all": {
+    "w1": {
+      "total": 473,
+      "known": 434,
+      "unknown": 39,
+      "unknown_pct": 8.2,
+      "hit": 79,
+      "pct_of_all": 16.7,
+      "pct_of_known": 18.2
+    },
+    "w2": {
+      "total": 70,
+      "known": 64,
+      "unknown": 6,
+      "unknown_pct": 8.6,
+      "hit": 46,
+      "pct_of_all": 65.7,
+      "pct_of_known": 71.9
+    }
+  },
+  "ideological_known_vs_all": {
+    "w1": {
+      "total": 473,
+      "known": 434,
+      "unknown": 39,
+      "unknown_pct": 8.2,
+      "hit": 299,
+      "pct_of_all": 63.2,
+      "pct_of_known": 68.9
+    },
+    "w2": {
+      "total": 70,
+      "known": 64,
+      "unknown": 6,
+      "unknown_pct": 8.6,
+      "hit": 15,
+      "pct_of_all": 21.4,
+      "pct_of_known": 23.4
+    }
+  },
+  "mann_whitney_waves": {
+    "U": 16569.5,
+    "p": "< 0.0001",
+    "med_w1": 12.0,
+    "med_w2": 7.0
+  },
+  "mann_whitney_in_absentia_vs_in_person": {
+    "U": 51111.0,
+    "p": "< 0.0001",
+    "med_abs": 12.0,
+    "med_per": 7.5
+  },
+  "per_article_control": {
+    "art_258": {
+      "w1_n": 42,
+      "w2_n": 55,
+      "w1_real_n": 32,
+      "w1_med": 6.0,
+      "w1_mean": 6.63,
+      "w2_real_n": 46,
+      "w2_med": 6.54,
+      "w2_mean": 7.13,
+      "mw_U": 650.5,
+      "mw_p": "0.3851"
+    },
+    "art_258_3": {
+      "w1_n": 387,
+      "w2_n": 10,
+      "w1_real_n": 359,
+      "w1_med": 12.0,
+      "w1_mean": 11.16,
+      "w2_real_n": 9,
+      "w2_med": 10.0,
+      "w2_mean": 11.22,
+      "mw_U": 1762.5,
+      "mw_p": "0.6410"
+    },
+    "in_absentia_by_article": {
+      "258": {
+        "U": 434.5,
+        "p": "0.0043",
+        "abs_med": 10.0,
+        "per_med": 6.0
+      },
+      "258-3": {
+        "U": 27315.0,
+        "p": "< 0.0001",
+        "abs_med": 12.0,
+        "per_med": 8.0
+      },
+      "258-5": {
+        "U": 23.5,
+        "p": "0.0216",
+        "abs_med": 8.0,
+        "per_med": 3.42
+      }
+    }
+  },
+  "reward_usd_2022_2026": {
+    "n": 23,
+    "median": 500.0,
+    "mean": 1663.72,
+    "min": 48.08,
+    "max": 10000.0
+  },
+  "life_imprisonment_count": 5,
+  "life_imprisonment_ids": [
+    "138244293",
+    "128377587",
+    "123228999",
+    "95638731",
+    "86718700"
+  ],
+  "domestic_terrorism_count": 7,
+  "domestic_terrorism_pct": 1.25,
+  "full_acquittals_count": 9,
+  "partial_acquittals_count": 8,
+  "missing_real_prison_years_count": 0
+}

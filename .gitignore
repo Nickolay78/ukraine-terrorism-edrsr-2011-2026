@@ -1,0 +1,24 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets & API keys (NEVER commit)
+.env
+*.key
+secrets.json
+
+# Large raw EDRSR database & full-text archives (re-download from court.gov.ua open data)
+*.duckdb
+*.duckdb.wal
+raw_texts/
+edrsr_archives/
+
+# Local reproduction scratch outputs
+reproduced_outputs/
+
+# OS artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,435 @@
+{
+  "generated_at": "2026-12-21T23:30:52",
+  "database_span": {
+    "min_year": 2006,
+    "max_year": 2026,
+    "datasets_count": 25,
+    "total_raw_rows_in_db": 160504276
+  },
+  "criminal_corpus": {
+    "total_decisions": 32987,
+    "unique_cases": 3632,
+    "with_url": 20200,
+    "url_recovered_from_earlier_slice": 10,
+    "verdicts_total": 1303,
+    "verdicts_with_url": 745,
+    "postanovy_total": 1060,
+    "postanovy_with_url": 438,
+    "ukhvaly_total": 30583,
+    "ukhvaly_with_url": 18993
+  },
+  "non_criminal_anomalies": 8,
+  "by_article": [
+    {
+      "article": "ст. 258",
+      "article_title": "Терористичний акт",
+      "total_decisions": 5174,
+      "unique_cases": 652,
+      "with_url": 4194,
+      "url_recovered": 4,
+      "verdicts_total": 187,
+      "verdicts_with_url": 137,
+      "postanovy_total": 121,
+      "postanovy_with_url": 117,
+      "ukhvaly_total": 4857,
+      "ukhvaly_with_url": 3931,
+      "other_forms": 9,
+      "min_year": 2011,
+      "max_year": 2026
+    },
+    {
+      "article": "ст. 258-1",
+      "article_title": "Втягнення у вчинення терористичного акту",
+      "total_decisions": 40,
+      "unique_cases": 7,
+      "with_url": 38,
+      "url_recovered": 0,
+      "verdicts_total": 4,
+      "verdicts_with_url": 3,
+      "postanovy_total": 0,
+      "postanovy_with_url": 0,
+      "ukhvaly_total": 36,
+      "ukhvaly_with_url": 35,
+      "other_forms": 0,
+      "min_year": 2014,
+      "max_year": 2021
+    },
+    {
+      "article": "ст. 258-2",
+      "article_title": "Публічні заклики до вчинення терористичного акту",
+      "total_decisions": 180,
+      "unique_cases": 23,
+      "with_url": 173,
+      "url_recovered": 0,
+      "verdicts_total": 12,
+      "verdicts_with_url": 11,
+      "postanovy_total": 4,
+      "postanovy_with_url": 4,
+      "ukhvaly_total": 163,
+      "ukhvaly_with_url": 157,
+      "other_forms": 1,
+      "min_year": 2013,
+      "max_year": 2026
+    },
+    {
+      "article": "ст. 258-3",
+      "article_title": "Створення терористичної групи чи терористичної організації",
+      "total_decisions": 26157,
+      "unique_cases": 2671,
+      "with_url": 14740,
+      "url_recovered": 6,
+      "verdicts_total": 1029,
+      "verdicts_with_url": 545,
+      "postanovy_total": 921,
+      "postanovy_with_url": 303,
+      "ukhvaly_total": 24177,
+      "ukhvaly_with_url": 13879,
+      "other_forms": 30,
+      "min_year": 2013,
+      "max_year": 2026
+    },
+    {
+      "article": "ст. 258-4",
+      "article_title": "Сприяння вчиненню терористичного акту",
+      "total_decisions": 35,
+      "unique_cases": 14,
+      "with_url": 32,
+      "url_recovered": 0,
+      "verdicts_total": 8,
+      "verdicts_with_url": 7,
+      "postanovy_total": 0,
+      "postanovy_with_url": 0,
+      "ukhvaly_total": 27,
+      "ukhvaly_with_url": 25,
+      "other_forms": 0,
+      "min_year": 2014,
+      "max_year": 2023
+    },
+    {
+      "article": "ст. 258-5",
+      "article_title": "Фінансування тероризму",
+      "total_decisions": 1401,
+      "unique_cases": 363,
+      "with_url": 1023,
+      "url_recovered": 0,
+      "verdicts_total": 63,
+      "verdicts_with_url": 42,
+      "postanovy_total": 14,
+      "postanovy_with_url": 14,
+      "ukhvaly_total": 1323,
+      "ukhvaly_with_url": 966,
+      "other_forms": 1,
+      "min_year": 2014,
+      "max_year": 2026
+    },
+    {
+      "article": "ст. 258-6",
+      "article_title": "Перетинання державного кордону України з терористичною метою",
+      "total_decisions": 0,
+      "unique_cases": 0,
+      "with_url": 0,
+      "url_recovered": 0,
+      "verdicts_total": 0,
+      "verdicts_with_url": 0,
+      "postanovy_total": 0,
+      "postanovy_with_url": 0,
+      "ukhvaly_total": 0,
+      "ukhvaly_with_url": 0,
+      "other_forms": 0,
+      "min_year": "",
+      "max_year": ""
+    }
+  ],
+  "by_judgment_form": [
+    {
+      "judgment_code": "5",
+      "judgment_name": "Ухвала",
+      "total_decisions": 30583,
+      "with_url": 18993,
+      "share_pct": 92.71
+    },
+    {
+      "judgment_code": "1",
+      "judgment_name": "Вирок",
+      "total_decisions": 1303,
+      "with_url": 745,
+      "share_pct": 3.95
+    },
+    {
+      "judgment_code": "2",
+      "judgment_name": "Постанова",
+      "total_decisions": 1060,
+      "with_url": 438,
+      "share_pct": 3.21
+    },
+    {
+      "judgment_code": "10",
+      "judgment_name": "Окрема думка",
+      "total_decisions": 32,
+      "with_url": 19,
+      "share_pct": 0.1
+    },
+    {
+      "judgment_code": "3",
+      "judgment_name": "Рішення",
+      "total_decisions": 7,
+      "with_url": 3,
+      "share_pct": 0.02
+    },
+    {
+      "judgment_code": "6",
+      "judgment_name": "Окрема ухвала",
+      "total_decisions": 2,
+      "with_url": 2,
+      "share_pct": 0.01
+    }
+  ],
+  "by_instance": [
+    {
+      "instance_code": "3",
+      "instance_name": "Перша",
+      "total_decisions": 28524,
+      "verdicts_total": 1291,
+      "postanovy_total": 1003,
+      "ukhvaly_total": 26194
+    },
+    {
+      "instance_code": "2",
+      "instance_name": "Апеляційна",
+      "total_decisions": 4074,
+      "verdicts_total": 12,
+      "postanovy_total": 5,
+      "ukhvaly_total": 4053
+    },
+    {
+      "instance_code": "1",
+      "instance_name": "Касаційна",
+      "total_decisions": 389,
+      "verdicts_total": 0,
+      "postanovy_total": 52,
+      "ukhvaly_total": 336
+    }
+  ],
+  "download_verdicts": {
+    "requested": 745,
+    "status_counts": {
+      "downloaded_ok": 611,
+      "http_error": 134
+    },
+    "ready_texts_by_article": {
+      "ст. 258": 120,
+      "ст. 258-3": 439,
+      "ст. 258-5": 32,
+      "ст. 258-2": 11,
+      "ст. 258-4": 7,
+      "ст. 258-1": 2
+    },
+    "ready_texts_total": 611,
+    "error_count": 134,
+    "errors_sample": [
+      {
+        "doc_id": "83649623",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81819874",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82100819",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "82021096",
+        "article": "ст. 258",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81838501",
+        "article": "ст. 258",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81900401",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81793883",
+        "article": "ст. 258-5",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81874989",
+        "article": "ст. 258",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81765238",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81904363",
+        "article": "ст. 258-5",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81821038",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81439015",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81350393",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81155414",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81156738",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      }
+    ]
+  },
+  "download_postanovy": {
+    "requested": 438,
+    "status_counts": {
+      "downloaded_ok": 349,
+      "http_error": 89
+    },
+    "ready_texts_by_article": {
+      "ст. 258-3": 217,
+      "ст. 258-5": 14,
+      "ст. 258": 114,
+      "ст. 258-2": 4
+    },
+    "ready_texts_total": 349,
+    "error_count": 89,
+    "errors_sample": [
+      {
+        "doc_id": "80571669",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "80707600",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81512847",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "79029590",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "81555588",
+        "article": "ст. 258",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "77052712",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "77017593",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "76978175",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "78282688",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "77053347",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "76881240",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "76881268",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "76748491",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "76494429",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      },
+      {
+        "doc_id": "75965326",
+        "article": "ст. 258-3",
+        "status": "http_error",
+        "error": "HTTP 404"
+      }
+    ]
+  },
+  "ready_queues": {
+    "verdicts_ready": 611,
+    "postanovy_ready": 349,
+    "final_decisions_ready": 960
+  },
+  "elapsed_sec": 76.57
+}
